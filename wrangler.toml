@@ -1,4 +1,4 @@
-name = "simulator-visi-misi-tujuan"
+name = "simvistanew2"
 main = "worker.js"
 compatibility_date = "2026-01-01"
 
