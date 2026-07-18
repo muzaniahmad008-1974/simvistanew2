@@ -1,0 +1,8 @@
+# Salin berkas ini menjadi ".dev.vars" untuk pengembangan lokal (wrangler dev),
+# lalu isi dengan API key Anthropic Anda dari https://console.anthropic.com/settings/keys
+#
+# JANGAN commit berkas ".dev.vars" (sudah dimasukkan ke .gitignore).
+# Di dashboard Cloudflare, isi variabel yang sama lewat:
+# Workers & Pages → project ini → Settings → Variables and Secrets (tandai sebagai "Secret").
+
+ANTHROPIC_API_KEY=sk-ant-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
